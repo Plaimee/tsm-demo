@@ -1,0 +1,38 @@
+@import 'bootstrap/scss/bootstrap';
+
+html,
+body {
+  overflow: auto;
+}
+
+body {
+    margin: 0;
+    background-color: #f9fafb;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.nav-item {
+    width: 100%;
+    margin: 2px 0px;
+}
+
+.nav-link {
+    padding: 15px;
+    color: white;
+}
+
+
+
+.profile {
+    display: flex;
+    width: 50px;
+    height: 50px;
+    background-color: blue;
+    border-radius: 100%;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
